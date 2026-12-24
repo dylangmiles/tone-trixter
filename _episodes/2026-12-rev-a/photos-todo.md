@@ -8,7 +8,8 @@ All assets were exported from `private/photos/*.HEIC` with `sips -s format jpeg 
 | Section | Asset | Source |
 |---|---|---|
 | Opening hook | `field-camp.jpg` | IMG_3495 (29 Nov, Limpopo) |
-| Why a real board | `ground-domain-map.png` | `daisy/pcb/out/ground_domain_map.png` |
+| Why a real board | `ground-split.svg` (real Rev A layout, hatched/solid planes) | `_tools/gnd_split_svg.py` on `daisy@aeb49e3:pcb/tone_trixter.kicad_pcb` |
+| Then it played | `snr-journey.svg` (Ep 6 chart + Rev A bar) | `_tools/snr_journey.py` |
 | Enclosure first | `enclosure-template-dremel.jpg` | IMG_3329 (22 Nov) |
 | Enclosure first | `enclosure-rear-wall.jpg` | IMG_3331 |
 | Enclosure first | `enclosure-oled-cable.jpg` | IMG_3333 |

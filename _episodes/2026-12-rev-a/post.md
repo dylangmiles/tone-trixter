@@ -26,13 +26,13 @@ This is the story of the first factory board, Rev A. Most of it is about why it 
 
 The perfboard pedal worked. It played, it convolved, it had a tuner and a looper. So why bother?
 
-Because of one number: **−67 dBFS**. That was a faint tick that leaked from the display's data wires into the guitar input every time the screen refreshed. It was quiet, but it was always there. A copper-lined box had already killed the mains hum. The tick was different, though: it came from where the wires *ran*, and on perfboard you can't really control that.
+Because of one number: **−67 dBFS**. That was a faint tick that leaked from the display's data wires into the guitar input every time the screen refreshed. It was quiet, but it was always there. The September box had already killed the mains hum. The tick was different, though: it came from where the wires *ran*, and on perfboard you can't really control that.
 
-A printed circuit board is how you control it. It has four layers of copper, two of them solid sheets of ground, and you get to choose which layer every wire runs on. Put a noisy wire on the top and the sensitive one on the bottom, and the ground sheet between them works as a shield. Once there's a sheet of metal in the way, the distance between them hardly matters.
+A printed circuit board is how you control it. It has four layers of copper, one of them a solid sheet of ground, and you get to choose which layer every wire runs on. Put a noisy wire on the top and the sensitive one on the bottom, and the ground sheet between them works as a shield. Once there's a sheet of metal in the way, the distance between them hardly matters.
 
-![The ground plane split in two, drawn as a map of the board. Parts on the analog side are marked with circles, parts on the digital side with squares, and a single diamond marks the one point where the two grounds are allowed to meet.](assets/ground-domain-map.png)
+![The Rev A board seen from the parts side, with its inner ground plane drawn over the real tracks and pads. The upper part of the board is hatched and labelled DIGITAL GROUND: it holds the 48 V phantom supply, the microSD slot, the headphone amp and half of the Daisy. The lower part is solid and labelled ANALOG GROUND: guitar in, mic and XLR in, the mic preamp and the output. A white diamond, captioned "the one place they meet", sits on the boundary between them, right beside the Daisy.](assets/ground-split.svg)
 
-The board's ground is split into an analog half and a digital half, joined at exactly one point. That's the diamond on the map above. Circles are the quiet audio parts, squares are the noisy digital ones.
+The board's ground is split in two: a digital half (hatched) for the power supply, the memory card and the display bus, and an analog half (solid) for everything the guitar signal touches. They're joined at exactly one point, the diamond. Noise from the digital side has to cross that single point to reach the input, and it can't take a shortcut on the way. The Daisy straddles the line, because it's the one part that has to live in both worlds.
 
 ## Enclosure First, Board Second
 
@@ -127,7 +127,15 @@ So the card now gets its own power switch: a tiny transistor, a couple of resist
 
 With those three fixes, board #2 plays: guitar in, the body IR running, presets and backing tracks off the card, audio over USB to a laptop. The second input takes a microphone on the XLR socket, including the condenser that needs 48 V phantom power from the board's own little power supply. That was a circuit I'd never built before this board.
 
-As for the tick this board was made to fix: with the input shorted, the noise floor measures **−95.5 dBFS**. Mains hum falls by **45 dB**, down into the noise. The only hum left comes from the temporary wire on the input jack, which acts as a small aerial, and that wire goes away with Rev B.
+And it's quiet. For the first time I could read the noise floor straight off the converter, over USB, with no audio interface in the path to limit what I could see. With the input shorted, it sits at **−95.5 dBFS**. Plug a guitar in without playing and there's some hum, but shorting the input drops it by **45 dB**. So it comes from the temporary wire on the input jack acting as a small aerial, not from the board, and that wire goes away with Rev B.
+
+<!-- CHECK: was the −67 dBFS display-bus tick measured on Rev A (meters on)? If yes, add the number here — it's the thing this board was built to fix. -->
+
+That puts Rev A at the end of a line that runs all the way back to the first breadboard:
+
+![A bar chart titled "Usable dynamic range, board by board", in decibels. Breadboard at −46 dB (a grey bar below the zero line, "noise beats signal"); First proto +10 dB ("shorter traces"); In the box +30 dB ("V1, copper-lined"); Re-staged +51 dB ("headroom reclaimed"); Daisy, bare box +65 dB ("floor = mains hum"); Daisy, closed box at least 96 dB, its top edge dashed ("floor = the instrument"). Then a dotted dividing line marked "new method: no instrument in the way", and Rev A PCB as a hatched bar at about 94 dB ("read off the converter").](assets/snr-journey.svg)
+
+The last bar is measured a new way, so it isn't strictly like-for-like with the one before it. September's "at least 96" was the point where my audio interface ran out. Rev A's 94 is the pedal's own floor, read from the inside. They land within a couple of decibels of each other, and that's the result: the board didn't make the pedal quieter. It kept it this quiet while adding a 48 V phantom supply, a headphone amp, a memory card and a second input on the same 13 cm of fibreglass.
 
 <!-- AUDIO (optional): 10 s idle + a few strums through board #2, MP3 256k — PHOTOS.md #10 -->
 
