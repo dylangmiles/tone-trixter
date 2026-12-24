@@ -16,7 +16,7 @@ Episode 7 ended with a promise: a real printed circuit board, designed for the t
 
 This is where it ended up a fortnight after the boards arrived:
 
-![A folding table on a shaded deck at a bush camp, with a row of canvas safari tents and dry bushveld behind. On the table: a slim travel guitar with an open frame body, its hard case open beside it, a small black battery box, and a raw aluminium pedal with "Tone Trixie" hand-lettered across the top in marker, all cabled together.](assets/field-camp.jpg)
+![A folding table on a raised, shaded deck at a bush camp, looking out over the camp's row of canvas safari tents and the dry bushveld beyond. On the table: a slim travel guitar with an open frame body, its hard case open beside it, a small black battery box, and a raw aluminium pedal with "Tone Trixie" hand-lettered across the top in marker, all cabled together.](assets/field-camp.jpg)
 
 This is the story of the first factory board, Rev A. Most of it is about why it didn't work.
 
@@ -163,12 +163,15 @@ The last bar is measured a different way, so it isn't strictly like-for-like wit
 
 A pedal that only works on the bench isn't finished, so a week after it went into its box I took it away.
 
-The test was a bush camp in Limpopo. I had a Yamaha SLG110S silent guitar (a travel guitar that's mostly an outline, with a piezo pickup), a battery box, and the pedal, with its name lettered across the lid in marker. <!-- CHECK: add what you didn't have — mains? laptop? — and when you lettered it -->
+The test was a bush camp in Limpopo. I had a Yamaha SLG110S silent guitar (a travel guitar that's mostly an outline, with a piezo pickup), a battery box, and the pedal, with its name lettered across the lid in marker.
 
 ![The pedal on a camp table with its cables running off to the guitar and the battery box. The guitar lies alongside, its hard case open behind it.](assets/field-table.jpg)
 
-<!-- YOUR WORDS: how it went — what you played, what it sounded like through the speaker/headphones,
-     anything that misbehaved, how long the battery lasted. 2–4 short paragraphs. -->
+I set up on a raised deck looking out over the camp's tents, and ran the pedal off the battery box for a few hours before it needed charging.
+
+What made it was the quiet. The bush is a very quiet place, and that let me hear just how quiet the pedal is. On the bench at home its floor is a number I measure; out there it was something I could listen for and not find. With nothing else in the way, all that was left was the guitar, and I could really appreciate the quality of the sound coming through.
+
+That was the previous section's measurement, turned into a few hours of playing.
 
 The SLG had no preset of its own yet; it was borrowing the Garrison's. The day after I got back, one recording of it through Studio was enough to give it its own: the level matched to bypass, and its pickup's boomy 100 Hz region pulled down by 9 dB.
 
