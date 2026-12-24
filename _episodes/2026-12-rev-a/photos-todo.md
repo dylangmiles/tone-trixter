@@ -42,4 +42,4 @@ All assets were exported from `private/photos/*.HEIC` with `sips -s format jpeg 
 - Fill the `YOUR WORDS` field-test paragraphs + the `CHECK` note; set `date:`.
 - Make `/assets/og/og-episode-8.jpg` (1200×630) from `field-camp.jpg`.
 - Move `post.md` + `assets/` to `blog/_episodes/2026-12-rev-a/`, delete the `<!-- -->` notes.
-- Confirm the costs ($204 / ~$50 a board) are OK to publish. The camp isn't named; keep it that way unless you want to.
+- Costs removed (builder, 2026-12-24).

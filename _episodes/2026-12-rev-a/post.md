@@ -16,7 +16,7 @@ Episode 7 ended with a promise: a real printed circuit board, designed for the t
 
 This is where it ended up a fortnight after the boards arrived:
 
-![A folding table on a raised, shaded deck at a bush camp, looking out over the camp's row of canvas safari tents and the dry bushveld beyond. On the table: a slim travel guitar with an open frame body, its hard case open beside it, a small black battery box, and a raw aluminium pedal with "Tone Trixie" hand-lettered across the top in marker, all cabled together.](assets/field-camp.jpg)
+![A folding table on a raised, shaded deck at a bush camp, looking out over the camp's row of canvas safari tents and the dry bushveld beyond. On the table: a slim travel guitar with an open frame body, its foam-lined rifle case open beside it, a small black battery box, and a raw aluminium pedal with "Tone Trixie" hand-lettered across the top in marker, all cabled together.](assets/field-camp.jpg)
 
 This is the story of the first factory board, Rev A. Most of it is about why it didn't work.
 
@@ -57,7 +57,7 @@ A few decisions came straight out of that:
 
 The board has a headphone amplifier on it that comes in a package with no legs at all, just pads underneath. You can't solder that with an iron. That one part decided how the board gets built: **JLCPCB places every surface-mount part**, and I hand-solder only the big through-hole things (jacks, power connector, Daisy sockets, encoder).
 
-That means every part on the board needs a supplier part number, and every footprint has to match the part the factory actually stocks. Five boards came to **$204 delivered, about $50 each** once VAT and the courier were added. Most of that is a fixed setup cost, which is the reason the first run was only five.
+That means every part on the board needs a supplier part number, and every footprint has to match the part the factory actually stocks. Most of what a small run costs is a fixed setup charge that doesn't shrink with fewer boards, but a first spin was always going to have mistakes in it, so I ordered just five.
 
 Before they build anything, JLC sends back a render of where every part will land.
 
@@ -163,9 +163,11 @@ The last bar is measured a different way, so it isn't strictly like-for-like wit
 
 A pedal that only works on the bench isn't finished, so a week after it went into its box I took it away.
 
-The test was a bush camp in Limpopo. I had a Yamaha SLG110S silent guitar (a travel guitar that's mostly an outline, with a piezo pickup), a battery box, and the pedal, with its name lettered across the lid in marker.
+The test was a bush camp in Limpopo, and getting there meant flying. The Yamaha SLG110S silent guitar is a travel guitar, mostly an outline with a piezo pickup, and it went in the plane's hold packed in a rifle case to protect it.
 
-![The pedal on a camp table with its cables running off to the guitar and the battery box. The guitar lies alongside, its hard case open behind it.](assets/field-table.jpg)
+The pedal still looked like a prototype: bare diecast aluminium, with the logo sketched on the lid in permanent marker.
+
+![The pedal on a camp table with its cables running off to the guitar and the battery box. The guitar lies alongside, its foam-lined rifle case open behind it.](assets/field-table.jpg)
 
 I set up on a raised deck looking out over the camp's tents, and ran the pedal off the battery box for a few hours before it needed charging.
 
@@ -192,7 +194,7 @@ Rev A was always going to be a test board. That's why I only ordered five. It di
 
 Every row on that list was a mistake I made, and every one is now a line in the design script, so the next run can't repeat it.
 
-Rev B is already being made.
+Rev B is already being made. And the marker-pen lid is on its way out: the next box gets a proper paint job with a stencilled logo.
 
 ---
 
