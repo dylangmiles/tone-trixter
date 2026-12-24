@@ -39,6 +39,10 @@ defaults:
       type: episodes
     values:
       layout: episode
+  - scope:
+      path: "googlef9bd32e30d6c60dd.html"   # Search Console verification — keep out of the sitemap
+    values:
+      sitemap: false
 
 # Keep the firmware repo's own files and per-episode social copy out of the build.
 # Audio (LFS-tracked wav) IS copied into _site: the GitHub Actions build checks out
