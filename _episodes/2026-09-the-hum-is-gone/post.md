@@ -1,5 +1,6 @@
 ---
 title: "The Hum Is Gone"
+description: "How a copper-lined box took the Tone Trixie pedal from 65 to at least 96 dB of usable dynamic range, and what was really making the hum."
 subtitle: "The new board measured thirty decibels quieter. The graph barely moved. And then the copper went in."
 episode: 6
 date: 2026-09-13

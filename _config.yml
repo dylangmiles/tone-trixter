@@ -1,7 +1,9 @@
-title: Tone Trixter
+title: Tone Trixie
+tagline: Acoustic guitar pedal build log
 description: >-
-  Turning a $7 codec chip into a $300 studio microphone — a real-time
-  guitar-pedal build log. Built in Cape Town, South Africa.
+  Tone Trixie: a DIY acoustic guitar pedal that makes a piezo pickup sound
+  like a studio mic, using real-time impulse-response convolution. A build
+  log from Cape Town, South Africa.
 author: Dylan Miles
 
 # Project site lives at https://dylangmiles.github.io/tone-trixter/
