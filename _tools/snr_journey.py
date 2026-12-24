@@ -1,9 +1,9 @@
 """Usable dynamic range, board by board — Episode 6's chart with Rev A added as bar 7.
 
 Run: python -I snr_journey.py out.svg
-Bars 1–6 are the published Episode 6 values. Bar 7 (Rev A board #2, 2026-11-19): input-shorted floor
-−95.5 dBFS RMS read straight off the ADC over USB, against the Daisy ADC ceiling (−1.4 dBFS, measured
-Sept; per-architecture) → 94 dB. Different method from bar 6 (pedal output via the GC-8), so it's drawn
+Bars 1–6 are the published Episode 6 values. Bar 7 (Rev A board #3 in the 1590XX, 2026-11-22, guitar
+plugged in, phantom off): overall RMS −97.9 dBFS read straight off the ADC over USB (board2_chA_noise_baseline captures/enclosure-02),
+against the Rev A clip point measured at 0 dBFS → ~98 dB. Different path from bar 6 (output via the GC-8), so it's drawn
 hatched with a method break, not as a smooth continuation. Bars are told apart by label + pattern, not hue.
 """
 import sys
@@ -21,7 +21,7 @@ bars = [  # label, note, value, shown text, colour, style
     ("Re-staged", "headroom reclaimed", 51, "+51 dB", RED, "solid"),
     ("Daisy, bare box", "floor = mains hum", 65, "+65 dB", RED, "solid"),
     ("Daisy, closed box", "floor = the instrument", 96, "≥96 dB", BLUE, "open-top"),
-    ("Rev A PCB", "read off the converter", 94, "≈94 dB", GREEN, "hatched"),
+    ("Rev A, in the box", "hum gone", 98, "≈98 dB", GREEN, "hatched"),
 ]
 
 plt.rcParams.update({"font.family": "Helvetica", "svg.fonttype": "none"})
@@ -62,7 +62,7 @@ ax.set_xlim(-0.75, len(bars) - 0.4); ax.set_ylim(-52, 110)
 ax.axis("off")
 fig.text(0.06, 0.93, "Usable dynamic range, board by board", fontsize=15, fontweight="bold", color=INK)
 fig.text(0.06, 0.855, "0 dB line = signal equals noise · bars 1–3: earlier instruments and metrics · bars 4–6: one rig, ADC clip level minus noise floor, full band\n"
-         "bar 7: floor read directly off the converter, input shorted", fontsize=9.5, color=MUTE)
+         "bar 7: floor read straight off the converter over USB, guitar plugged in, box closed; clip point measured at 0 dBFS", fontsize=9.5, color=MUTE)
 plt.subplots_adjust(left=0.06, right=0.99, top=0.82, bottom=0.03)
 fig.savefig(sys.argv[1], facecolor=BG)
 print("wrote", sys.argv[1])

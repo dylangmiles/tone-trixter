@@ -127,15 +127,9 @@ So the card now gets its own power switch: a tiny transistor, a couple of resist
 
 With those three fixes, board #2 plays: guitar in, the body IR running, presets and backing tracks off the card, audio over USB to a laptop. The second input takes a microphone on the XLR socket, including the condenser that needs 48 V phantom power from the board's own little power supply. That was a circuit I'd never built before this board.
 
-And it's quiet. For the first time I could read the noise floor straight off the converter, over USB, with no audio interface in the path to limit what I could see. With the input shorted, it sits at **−95.5 dBFS**. Plug a guitar in without playing and there's some hum, but shorting the input drops it by **45 dB**. So it comes from the temporary wire on the input jack acting as a small aerial, not from the board, and that wire goes away with Rev B.
+On the bench, with a guitar plugged in but not playing, there was still some 50 Hz hum. Shorting the input drops it by **45 dB**, so it isn't the board: it's the temporary wire on the input jack, acting as a small aerial. Rev B's corrected jack doesn't need that wire.
 
-<!-- CHECK: was the −67 dBFS display-bus tick measured on Rev A (meters on)? If yes, add the number here — it's the thing this board was built to fix. -->
-
-That puts Rev A at the end of a line that runs all the way back to the first breadboard:
-
-![A bar chart titled "Usable dynamic range, board by board", in decibels. Breadboard at −46 dB (a grey bar below the zero line, "noise beats signal"); First proto +10 dB ("shorter traces"); In the box +30 dB ("V1, copper-lined"); Re-staged +51 dB ("headroom reclaimed"); Daisy, bare box +65 dB ("floor = mains hum"); Daisy, closed box at least 96 dB, its top edge dashed ("floor = the instrument"). Then a dotted dividing line marked "new method: no instrument in the way", and Rev A PCB as a hatched bar at about 94 dB ("read off the converter").](assets/snr-journey.svg)
-
-The last bar is measured a new way, so it isn't strictly like-for-like with the one before it. September's "at least 96" was the point where my audio interface ran out. Rev A's 94 is the pedal's own floor, read from the inside. They land within a couple of decibels of each other, and that's the result: the board didn't make the pedal quieter. It kept it this quiet while adding a 48 V phantom supply, a headphone amp, a memory card and a second input on the same 13 cm of fibreglass.
+<!-- CHECK: was the −67 dBFS display-bus tick measured on Rev A (meters on)? If yes, add the number here — it's the thing this board was built to fix. (Bench notes 2026-11-20: with the OLED running and a guitar plugged in, the floor and hum were identical to without it.) -->
 
 <!-- AUDIO (optional): 10 s idle + a few strums through board #2, MP3 256k — PHOTOS.md #10 -->
 
@@ -146,6 +140,26 @@ Then it went into the box.
 ![The closed pedal on the cutting mat: two silver footswitches at the front, the knob at the top right, and the little screen in its window showing "Hotel Cal 60". A guitar lead and a USB cable come out of the back.](assets/enclosure-lid-on.jpg)
 
 ![The back wall with everything plugged in: an XLR microphone cable, the big combo socket, a jack lead, the USB-C lead and the power lead, in one row.](assets/enclosure-rear-plugged.jpg)
+
+## Where the Noise Went
+
+With the board in the diecast box and the lid on, I recorded the input straight off the converter over USB, with a guitar plugged in and not being played. This is the first time I've measured the pedal's floor with no audio interface in the way. Every number before this one was partly a measurement of my measuring kit.
+
+| | Bare board, on the bench | Board in the 1590XX, lid on |
+|---|---|---|
+| 50 Hz mains hum | −75 dBFS | **−111 dBFS** |
+| Total noise floor | −78 dBFS | **−98 dBFS** |
+| Noise floor as you'd hear it (20 Hz–20 kHz, A-weighted) | — | **−104 dBFS** |
+
+Closing the lid took the hum down by about **30 dB** (29 dB, measured on the same board). What's left of it is now so small that filtering out every mains harmonic changes the total by less than half a decibel. Hum isn't what sets the floor any more. Nothing in particular is: what remains is a thin wash of hiss, spread across the whole band.
+
+The electronics themselves are quieter still. Split the floor into the hair-thin frequency slices an analyser works in, and each slice of the board's own noise sits around **−157 dBFS**. Added back together across the audio band, they come to roughly that −98.
+
+That −98 against a clip point I measured at 0 dBFS gives Rev A about **98 dB** of usable range. It's the latest point on a line that runs all the way back to the first breadboard:
+
+![A bar chart titled "Usable dynamic range, board by board", in decibels. Breadboard at −46 dB (a grey bar below the zero line, "noise beats signal"); First proto +10 dB ("shorter traces"); In the box +30 dB ("V1, copper-lined"); Re-staged +51 dB ("headroom reclaimed"); Daisy, bare box +65 dB ("floor = mains hum"); Daisy, closed box at least 96 dB, its top edge dashed ("floor = the instrument"). Then a dotted dividing line marked "new method: no instrument in the way", and Rev A, in the box, as a hatched bar at about 98 dB ("hum gone").](assets/snr-journey.svg)
+
+The last bar is measured a different way, so it isn't strictly like-for-like with the one before it. September's "at least 96" was where my audio interface ran out; Rev A's 98 is the pedal's own floor, read from the inside. What the two together say is that the floor didn't get worse when the board took on a 48 V phantom supply, a headphone amp, a memory card and a second input. With the interface out of the way, I can finally see past where September stopped.
 
 ## Out in the Bush
 
