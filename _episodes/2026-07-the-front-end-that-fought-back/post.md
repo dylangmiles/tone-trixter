@@ -1,5 +1,6 @@
 ---
 title: "Threading the Needle: The Front End That Fought Back"
+description: "Piezo buffer showdown for an acoustic guitar pedal: an OPA1642 op-amp against a JFET, measured for headroom, distortion and hiss."
 subtitle: "I built a fancier buffer certain it would win. Then I measured it."
 episode: 4
 date: 2026-07-24

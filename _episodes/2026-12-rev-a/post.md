@@ -1,5 +1,6 @@
 ---
 title: "Rev A"
+description: "The first factory PCB for the Tone Trixie acoustic guitar pedal: a reversed diode, a miswired jack, a −98 dBFS noise floor and a field test in Limpopo."
 subtitle: "Five real circuit boards arrived from a factory. Not one of them would switch on."
 episode: 8
 date: 2026-12-24

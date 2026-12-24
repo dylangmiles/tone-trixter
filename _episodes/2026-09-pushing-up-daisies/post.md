@@ -1,5 +1,6 @@
 ---
 title: "Pushing Up Daisies"
+description: "Why the Tone Trixie guitar pedal moved from a Raspberry Pi Pico to a Daisy Seed 3: a 30 dB quieter codec, 3 ms latency, and every number re-measured."
 subtitle: "The episode I skipped. Between the front-end fight and the copper, the whole computer changed — and every number with it."
 episode: 7
 date: 2026-09-16

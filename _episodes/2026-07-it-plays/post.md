@@ -1,5 +1,6 @@
 ---
 title: "It Plays"
+description: "The Tone Trixie acoustic guitar pedal leaves the bench: a build video and a live take through the IR-convolution prototype."
 subtitle: "The pedal leaves the bench — a build video, and a live take"
 episode: 3
 date: 2026-07-14

@@ -1,5 +1,6 @@
 ---
 title: "Can a $7 Chip Sound Like a $300 Microphone?"
+description: "Piezo pickups make acoustic guitars sound thin and quacky. Can a Pico 2 fix that live with impulse-response convolution? The Tone Trixie build begins."
 episode: 1
 date: 2026-04-03
 permalink: /episodes/2026-04-can-a-7-dollar-chip-sound-like-a-300-dollar-mic/

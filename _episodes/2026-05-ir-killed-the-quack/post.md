@@ -1,5 +1,6 @@
 ---
 title: "IR Killed the Quack"
+description: "First live audio through the Tone Trixie prototype: a piezo acoustic guitar through a Pico 2 and a microphone impulse response, before and after."
 subtitle: "And it sounds like a microphone"
 episode: 2
 date: 2026-05-31

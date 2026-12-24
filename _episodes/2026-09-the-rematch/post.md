@@ -1,5 +1,6 @@
 ---
 title: "The Rematch"
+description: "Op-amp vs JFET piezo buffer, rerun at 9 V: distortion fell from 8.9% to 0.036% and the op-amp won. Why a part that measures the same every time matters."
 subtitle: "Last episode the cheap part won. It turns out I'd been judging the other one on a bad day."
 episode: 5
 date: 2026-09-04
