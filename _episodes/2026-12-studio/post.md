@@ -15,7 +15,7 @@ image:
 
 Every preset on the pedal used to be tuned the same way: play a bit, turn the knob, squint at a screen the size of a postage stamp, play again, and try to remember what it sounded like a minute ago. It works, but it's slow, and it hides the most useful thing of all: what the pedal is actually *doing* to the sound.
 
-So alongside the board in [Episode 8](/tone-trixter/episodes/2026-12-rev-a/), I built a desktop app. It plugs into the pedal over the same USB cable that already carries audio, and it shows the sound coming in, the sound going out, and the difference between them, live, while I play.
+So alongside the board in [Episode 8]({{ '/episodes/2026-12-rev-a/' | relative_url }}), I built a desktop app. It plugs into the pedal over the same USB cable that already carries audio, and it shows the sound coming in, the sound going out, and the difference between them, live, while I play.
 
 ![Tone Trixie Studio on a Mac during a recording session, still wearing its old name, Tone Trixter Studio, in the title bar. The big panel on the left is a spectrum from 20 Hz to 20 kHz, banded into regions labelled sub, boom, body, mud, mids, presence and air, with traces for the guitar pickup and a microphone. Below it, a recorded take is drawn as a waveform with a short section picked out for looping. Down the right-hand side, the pedal's settings for the current preset, slg110s: input level, the body IR, five EQ sliders with the low shelf at −9 dB, and the saturation settings with a small S-shaped curve.](assets/studio-mic-match.jpg)
 
@@ -81,7 +81,7 @@ The first match IR to go onto the pedal for real was the Garrison's, on 27 Novem
 
 One thing caught me out. The first match IRs added about 21 milliseconds of delay, far more than the pedal's own 3. The filter's peak sat in the middle of its 2048 points instead of at the start. That's a normal way to build a filter, but in a live pedal you feel it. Reshaping it so the energy comes first (*minimum phase*) kept the sound identical and brought the delay back to zero.
 
-This is also how the travel guitar in [Episode 8](/tone-trixter/episodes/2026-12-rev-a/) got its own preset the day after the bush trip: one recording, and Studio pointed at what to change. In the screenshot at the top, that's the −9 dB on the low shelf.
+This is also how the travel guitar in [Episode 8]({{ '/episodes/2026-12-rev-a/' | relative_url }}) got its own preset the day after the bush trip: one recording, and Studio pointed at what to change. In the screenshot at the top, that's the −9 dB on the low shelf.
 
 ## Saving to the Card
 
