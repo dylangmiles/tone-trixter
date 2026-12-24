@@ -3,7 +3,7 @@
 The published build log for the Tone Trixter, a guitar pedal that makes a piezo pickup sound like
 a studio microphone in real time.
 
-**Live site:** https://dylangmiles.github.io/tone-trixter/
+**Live site:** https://tonetrixie.com/ (was dylangmiles.github.io/tone-trixter/, which now redirects)
 
 Jekyll site, served by GitHub Pages via `.github/workflows/pages.yml`. Episodes are a
 folder-per-episode collection with co-located assets, not the flat `_posts` convention.

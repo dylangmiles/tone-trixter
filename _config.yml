@@ -6,13 +6,14 @@ description: >-
   log from Cape Town, South Africa.
 author: Dylan Miles
 
-# Project site lives at https://dylangmiles.github.io/tone-trixter/
-# Moved here from /pico-tone-trixter on 2026-08-13 so the build log can span
-# both hardware platforms; the old path serves redirects.
+# Site lives at https://tonetrixie.com/ (custom domain, Cloudflare DNS, 2026-12-24).
+# GitHub Pages redirects the old https://dylangmiles.github.io/tone-trixter/ URLs here.
+# History: moved from /pico-tone-trixter on 2026-08-13; that path serves redirects.
+# Redirects must stay indexable — never add noindex to them.
 # NOTE: the Actions build passes --baseurl from the Pages API, which overrides
 # the value below. It matters for local `bundle exec jekyll serve` only.
-url: "https://dylangmiles.github.io"
-baseurl: "/tone-trixter"
+url: "https://tonetrixie.com"
+baseurl: ""
 
 theme: minima
 # Dark palette is applied via assets/main.scss (minima 2.5 has no built-in skins).
@@ -38,6 +39,10 @@ defaults:
       type: episodes
     values:
       layout: episode
+  - scope:
+      path: "googlef9bd32e30d6c60dd.html"   # Search Console verification — keep out of the sitemap
+    values:
+      sitemap: false
 
 # Keep the firmware repo's own files and per-episode social copy out of the build.
 # Audio (LFS-tracked wav) IS copied into _site: the GitHub Actions build checks out
