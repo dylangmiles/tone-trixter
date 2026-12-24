@@ -2,7 +2,7 @@
 title: "Rev A"
 subtitle: "Five real circuit boards arrived from a factory. Not one of them would switch on."
 episode: 8
-date: 2026-12-13  # TODO set on publish
+date: 2026-12-24
 permalink: /episodes/2026-12-rev-a/
 image:
   path: /assets/og/og-episode-8.jpg
@@ -10,9 +10,7 @@ image:
   height: 630
 ---
 
-<!-- DRAFT — gaps are marked PHOTO: / YOUR WORDS / CHECK and listed in photos-todo.md (not built). -->
-
-Episode 7 ended with a promise: a real printed circuit board, designed for the two problems the Daisy build had left — a faint tick from the display bus, and the path the battery current takes home. This is that board. With it, the pedal stopped being something made of perfboard and jumper wire and became something a factory makes.
+Episode 7 ended with a promise: a real printed circuit board, designed for the problems the Daisy build had left, the biggest of them a faint tick from the display bus. This is that board. With it, the pedal stopped being something made of perfboard and jumper wire and became something a factory makes.
 
 This is where it ended up a fortnight after the boards arrived:
 
@@ -49,6 +47,7 @@ A few decisions came straight out of that:
 - **The screen lives on the lid**, not on the board. It sits in its window and connects through a short four-wire cable, so the board's height no longer has to line up with the glass to the millimetre.
 
 ![Looking into the open box from above. The small blue screen module is fixed face-down behind its window in the lid, with a four-coloured ribbon of wires running up to the circuit board, which stands on its edge at the back of the box. Two square pads of double-sided foam tape sit on the floor of the box.](assets/enclosure-oled-cable.jpg)
+
 - **USB leaves through a panel-mount lead.** The Daisy's own USB socket ended up hard against the wall with no room for a plug. It's also a fragile surface-mount part that I didn't want taking the force of every plug-in. A 15 cm USB-C extension, nutted to the back wall, takes that force instead.
 
 ![A short black USB-C extension lead on a cutting mat: a plug at one end, and at the other a threaded panel socket with a hex nut and a rubber dust cap.](assets/usb-panel-lead.jpg)
@@ -79,7 +78,7 @@ They arrived on 17 November.
 
 ![The other face of the same board: almost bare, just the outlines and holes for the knob, the two lights, the screen header and the two long rows where the Daisy plugs in.](assets/boards-arrived-bottom.jpg)
 
-I soldered on the power connector, plugged in 9 volts, and measured the supply rail. It read **0.6 V**.
+I soldered on the power connector, plugged in a 12 volt supply, and measured the supply rail. It read **0.6 V**.
 
 ![Board #2 on the bench at night under a desk lamp, with the Daisy plugged in, one big guitar jack soldered on and a red-and-black power lead clipped to it. Around it: a helping-hands clamp, a reel of solder wick, a syringe of flux and a pair of tweezers.](assets/bench-bringup.jpg)
 
@@ -93,8 +92,6 @@ The board has a protection diode across its input. It sits there doing nothing u
 
 **Lifting that one part off the board: 12 volts, first try.**
 
-<!-- PHOTO: close-up of D3's empty pads / the lifted TVS next to it (PHOTOS.md #6) -->
-
 The factory didn't get it wrong. They placed it exactly as I drew it. The mistake was in my design script, two lines that swapped the diode's ends. It looked right on the schematic and was backwards in copper, on every board.
 
 It also cost me a board. While chasing the wrong theories, I'd bridged across the reverse-polarity protection to rule it out, and then fed the board power the wrong way round. Board #1 came out of it with its power rail measuring 102 Ω where a healthy one reads 9.5 kΩ. It's on the shelf. **Board #2 is the pedal.**
@@ -104,8 +101,6 @@ It also cost me a board. While chasing the wrong theories, I'd bridged across th
 With power sorted, the guitar input was silent. Touching the jack's tip contact with a finger gave a loud, healthy hum in the speakers, so the whole chain behind it worked. Plugging in a guitar gave nothing.
 
 The input jacks are the switching kind. They have six legs: three for the plug, and three for a little spring switch that opens when a plug goes in. My footprint had wired the signal to the switch legs. With no plug in, the switch connected them, so a finger on the bare contact got through. Push a plug in and the switch opened, disconnecting the input from the plug.
-
-<!-- PHOTO: the K3599 jack close-up + the jumper wire on board #2 (PHOTOS.md #7) -->
 
 On Rev A the fix is a short wire from the right pad to the right leg. The output jack got the same treatment. Its switch is also the pedal's power switch, so the fix brought back battery power too.
 
@@ -128,8 +123,6 @@ With those three fixes, board #2 plays: guitar in, the body IR running, presets 
 On the bench, with a guitar plugged in but not playing, there was still some 50 Hz hum. Shorting the input drops it by **45 dB**, so it isn't the board: it's the temporary wire on the input jack, acting as a small aerial. Rev B's corrected jack doesn't need that wire.
 
 And the tick this whole board was built to get rid of? **Gone.** With the screen refreshing and a guitar plugged into the input, the floor and the hum measure exactly the same as they do with the screen switched off. The display's wires now run on the far side of the ground plane from the guitar's, and nothing gets across.
-
-<!-- AUDIO (optional): 10 s idle + a few strums through board #2, MP3 256k — PHOTOS.md #10 -->
 
 Then it went into the box.
 
@@ -194,7 +187,7 @@ Rev A was always going to be a test board. That's why I only ordered five. It di
 
 Every row on that list was a mistake I made, and every one is now a line in the design script, so the next run can't repeat it.
 
-Rev B is already being made. And the marker-pen lid is on its way out: the next box gets a proper paint job with a stencilled logo.
+Rev B is already here: the first board is built and working. And the marker-pen lid is on its way out: the next box gets a proper paint job with a stencilled logo.
 
 ---
 
