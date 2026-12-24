@@ -1,6 +1,6 @@
 ---
 title: "Studio"
-description: "Tone Trixter Studio: a desktop app that shows what the Tone Trixie guitar pedal does to a piezo signal, and builds an IR that makes the pickup sound like a mic."
+description: "Tone Trixie Studio: a desktop app that shows what the Tone Trixie guitar pedal does to a piezo signal, and builds an IR that makes the pickup sound like a mic."
 subtitle: "A pedal you tune by ear, through a knob and a screen the size of a stamp, needed a bigger window."
 episode: 9
 date: 2026-12-24  # TODO set on publish
@@ -11,19 +11,17 @@ image:
   height: 630
 ---
 
-<!-- DRAFT — open items: (1) naming paragraph under "Three Names" — settle Trixie vs Trixter first; (2) say whether Studio will be released (the repo is private today); (3) optional short screen-capture clip of a scrub or an A/B flip; (4) set date. -->
+<!-- DRAFT — open items: listen to the clip's audio before publishing; set date. -->
 
 Every preset on the pedal used to be tuned the same way: play a bit, turn the knob, squint at a screen the size of a postage stamp, play again, and try to remember what it sounded like a minute ago. It works, but it's slow, and it hides the most useful thing of all: what the pedal is actually *doing* to the sound.
 
 So alongside the board in [Episode 8](/tone-trixter/episodes/2026-12-rev-a/), I built a desktop app. It plugs into the pedal over the same USB cable that already carries audio, and it shows the sound coming in, the sound going out, and the difference between them, live, while I play.
 
-![Tone Trixter Studio on a Mac during a recording session. The big panel on the left is a spectrum from 20 Hz to 20 kHz, banded into regions labelled sub, boom, body, mud, mids, presence and air, with traces for the guitar pickup and a microphone. Below it, a recorded take is drawn as a waveform with a short section picked out for looping. Down the right-hand side, the pedal's settings for the current preset, slg110s: input level, the body IR, five EQ sliders with the low shelf at −9 dB, and the saturation settings with a small S-shaped curve.](assets/studio-mic-match.jpg)
+![Tone Trixie Studio on a Mac during a recording session, still wearing its old name, Tone Trixter Studio, in the title bar. The big panel on the left is a spectrum from 20 Hz to 20 kHz, banded into regions labelled sub, boom, body, mud, mids, presence and air, with traces for the guitar pickup and a microphone. Below it, a recorded take is drawn as a waveform with a short section picked out for looping. Down the right-hand side, the pedal's settings for the current preset, slg110s: input level, the body IR, five EQ sliders with the low shelf at −9 dB, and the saturation settings with a small S-shaped curve.](assets/studio-mic-match.jpg)
 
-## Three Names
+## One Name
 
-<!-- NAMING: rewrite once settled. Current names below; recommendation was to settle on "Trixie" (app = "Trixie Studio"). -->
-
-This is also a good moment to sort out the names, because there are now three of them. **Tone Trixie** is the pedal: the box on the floor, and the name on its circuit board and its screen. **Tone Trixter** is the whole project: this build log, the code and the boards. And **Tone Trixter Studio** is the new desktop app.
+A new app was also the moment to stop using two names. Until now the pedal was **Tone Trixie** and the project around it was **Tone Trixter**, which looked like a typo for each other and sent anyone searching for the project to a 1990s rock band. So from here on there's one name: the pedal is **Tone Trixie**, and the app is **Tone Trixie Studio**. The older name hangs on in a few web addresses and in the screenshots below, which were taken before the rename.
 
 ## One Cable, Two Jobs
 
@@ -62,6 +60,13 @@ Tuning by playing has a flaw: you never play the same phrase the same way twice,
 
 So Studio records. A take saves the dry pickup signal, and Studio can send it **back into the pedal** over the same USB cable, as if I were playing it again (*reamping*). Change a setting, replay the same take, and the only thing that's different is the setting. Pick out a short section of the waveform and it loops.
 
+<video controls preload="none" playsinline width="1280" height="756" poster="assets/studio-record-take-poster.jpg" style="width:100%;height:auto" aria-label="Fifteen seconds of Studio recording a take: the spectrum moves as the guitar is played, the take's waveform grows along the strip underneath, and recording stops to leave the finished take ready to scrub.">
+  <source src="assets/studio-record-take.mp4" type="video/mp4">
+  <a href="assets/studio-record-take.mp4">Watch the clip (MP4, 15 seconds)</a>
+</video>
+
+*Recording a take of the travel guitar with the mic alongside it. The take grows along the bottom while the spectrum follows the playing.*
+
 While it records, Studio also saves every frame of the display. Drag along the take afterwards and the whole view, spectrum and compressor and saturation included, jumps back to exactly that moment.
 
 ## Making the Pickup Sound Like a Microphone
@@ -99,8 +104,6 @@ Studio is about six weeks old and more than two hundred changes in. Next on the 
 - **Automatic EQ fitting** against the microphone, so the match IR handles the body and a few EQ moves tidy up the rest.
 - **Blind A/B**, so I can't tell which setting I'm hearing until after I've picked.
 - **Ear training**: solo a band, snapped to the harmonics of the note being played, to learn what each region of a guitar actually sounds like.
-
-<!-- AVAILABILITY: say here whether Studio will be released, and when/how. -->
 
 ---
 
