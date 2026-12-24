@@ -129,7 +129,7 @@ With those three fixes, board #2 plays: guitar in, the body IR running, presets 
 
 On the bench, with a guitar plugged in but not playing, there was still some 50 Hz hum. Shorting the input drops it by **45 dB**, so it isn't the board: it's the temporary wire on the input jack, acting as a small aerial. Rev B's corrected jack doesn't need that wire.
 
-<!-- CHECK: was the −67 dBFS display-bus tick measured on Rev A (meters on)? If yes, add the number here — it's the thing this board was built to fix. (Bench notes 2026-11-20: with the OLED running and a guitar plugged in, the floor and hum were identical to without it.) -->
+And the tick this whole board was built to get rid of? **Gone.** With the screen refreshing and a guitar plugged into the input, the floor and the hum measure exactly the same as they do with the screen switched off. The display's wires now run on the far side of the ground plane from the guitar's, and nothing gets across.
 
 <!-- AUDIO (optional): 10 s idle + a few strums through board #2, MP3 256k — PHOTOS.md #10 -->
 
