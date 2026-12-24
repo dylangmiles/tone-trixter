@@ -28,7 +28,7 @@ All assets were exported from `private/photos/*.HEIC` with `sips -s format jpeg 
 
 ## Still to shoot 📷 (staging on board #1 or #2 is fine)
 1. **D3 close-up** — empty SMA pads + the lifted TVS beside them, cathode band visible. *Must-have:* it's the climax.
-2. **SD power-switch bodge** on board #2 (the P-FET by J10, the cut via). *Must-have* for the SD section.
+2. ~~SD power-switch bodge~~: no photo exists; the section uses `sot23-tape.jpg`.
 3. **K3599 jack + tip jumper** close-up (board #2 underside). Nice-to-have; IMG_3298 shows the jack but not the jumper.
 4. Audio (optional): ~10 s idle + a few strums, or a clip from the field test → MP3 256k.
 

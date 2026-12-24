@@ -119,8 +119,6 @@ So the card now gets its own power switch: a tiny transistor, a couple of resist
 
 ![A strip of tiny three-legged surface-mount transistors still in their paper carrier tape, on a cutting mat.](assets/sot23-tape.jpg)
 
-<!-- PHOTO: the hand-wired SD power-switch bodge on board #2 (PHOTOS.md #8) — this is the money shot for this section -->
-
 ## Then It Played
 
 ![Board #2 out of its box but fully alive: the Daisy's red light on, the screen dangling on its cable and showing a backing track called "Hotel Cal 60" playing, two red footswitches hanging off on flying leads, a guitar cable in one jack and an XLR microphone cable plugged into the combo socket.](assets/bench-playing.jpg)
