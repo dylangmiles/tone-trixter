@@ -20,7 +20,7 @@ bars = [  # label, note, value, shown text, colour, style
     ("In the box", "V1, copper-lined", 30, "+30 dB", RED, "solid"),
     ("Re-staged", "headroom reclaimed", 51, "+51 dB", RED, "solid"),
     ("Daisy, bare box", "floor = mains hum", 65, "+65 dB", RED, "solid"),
-    ("Daisy, closed box", "floor = the instrument", 96, "≥96 dB", BLUE, "open-top"),
+    ("Daisy, lined", "floor = the instrument", 96, "≥96 dB", BLUE, "open-top"),
     ("Rev A, in the box", "hum gone", 98, "≈98 dB", GREEN, "hatched"),
 ]
 

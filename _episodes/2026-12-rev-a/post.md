@@ -24,7 +24,7 @@ This is the story of the first factory board, Rev A. Most of it is about why it 
 
 The perfboard pedal worked. It played, it convolved, it had a tuner and a looper. So why bother?
 
-Because of one number: **−67 dBFS**. That was a faint tick that leaked from the display's data wires into the guitar input every time the screen refreshed. It was quiet, but it was always there. The September box had already killed the mains hum. The tick was different, though: it came from where the wires *ran*, and on perfboard you can't really control that.
+Because of one number: **−67 dBFS**. That was a faint tick that leaked from the display's data wires into the guitar input every time the screen refreshed. It was quiet, but it was always there. The copper-lined box from September had already killed the mains hum. The tick was different, though: it came from where the wires *ran*, and on perfboard you can't really control that.
 
 A printed circuit board is how you control it. It has four layers of copper, one of them a solid sheet of ground, and you get to choose which layer every wire runs on. Put a noisy wire on the top and the sensitive one on the bottom, and the ground sheet between them works as a shield. Once there's a sheet of metal in the way, the distance between them hardly matters.
 
@@ -148,7 +148,7 @@ The electronics themselves are quieter still. Split the floor into the hair-thin
 
 That −98 against a clip point I measured at 0 dBFS gives Rev A about **98 dB** of usable range. It's the latest point on a line that runs all the way back to the first breadboard:
 
-![A bar chart titled "Usable dynamic range, board by board", in decibels. Breadboard at −46 dB (a grey bar below the zero line, "noise beats signal"); First proto +10 dB ("shorter traces"); In the box +30 dB ("V1, copper-lined"); Re-staged +51 dB ("headroom reclaimed"); Daisy, bare box +65 dB ("floor = mains hum"); Daisy, closed box at least 96 dB, its top edge dashed ("floor = the instrument"). Then a dotted dividing line marked "new method: no instrument in the way", and Rev A, in the box, as a hatched bar at about 98 dB ("hum gone").](assets/snr-journey.svg)
+![A bar chart titled "Usable dynamic range, board by board", in decibels. Breadboard at −46 dB (a grey bar below the zero line, "noise beats signal"); First proto +10 dB ("shorter traces"); In the box +30 dB ("V1, copper-lined"); Re-staged +51 dB ("headroom reclaimed"); Daisy, bare box +65 dB ("floor = mains hum"); Daisy, lined at least 96 dB, its top edge dashed ("floor = the instrument"). Then a dotted dividing line marked "new method: no instrument in the way", and Rev A, in the box, as a hatched bar at about 98 dB ("hum gone").](assets/snr-journey.svg)
 
 The last bar is measured a different way, so it isn't strictly like-for-like with the one before it. September's "at least 96" was where my audio interface ran out; Rev A's 98 is the pedal's own floor, read from the inside. What the two together say is that the floor didn't get worse when the board took on a 48 V phantom supply, a headphone amp, a memory card and a second input. With the interface out of the way, I can finally see past where September stopped.
 
