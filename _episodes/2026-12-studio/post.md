@@ -77,12 +77,12 @@ So Studio records. A take saves the dry pickup signal, and Studio can send it **
 
 While it records, Studio also saves every frame of the display. Drag along the take afterwards and the whole view, spectrum and compressor and saturation included, jumps back to exactly that moment.
 
-<video controls preload="none" playsinline muted width="1280" height="482" poster="assets/studio-scrub-poster.jpg" style="width:100%;height:auto" aria-label="About twenty seconds, silent, of the playhead being dragged back and forth along a recorded take of the Walden guitar. As it moves from note to note, the spectrum above redraws to show that exact moment of the take.">
+<video controls preload="none" playsinline width="1280" height="482" poster="assets/studio-scrub-poster.jpg" style="width:100%;height:auto" aria-label="About eighteen seconds of the playhead being dragged back and forth along a recorded take of the Walden guitar, with Hear scrub on, so you hear the take at the playhead as it moves. As it moves from note to note, the spectrum, the saturation curve and the compressor view all redraw to show that exact moment of the take.">
   <source src="assets/studio-scrub.mp4" type="video/mp4">
-  <a href="assets/studio-scrub.mp4">Watch the clip (MP4, 20 seconds, no sound)</a>
+  <a href="assets/studio-scrub.mp4">Watch the clip (MP4, 18 seconds, with sound)</a>
 </video>
 
-*Scrubbing through the take. Wherever the playhead lands, the display shows that moment as it was recorded. (No sound: scrubbing is silent.)*
+*Scrubbing through the take with **Hear scrub** on. Wherever the playhead lands, you hear that moment and the display, compressor and saturation included, shows it as it was recorded.*
 
 ## Making the Pickup Sound Like a Microphone
 
