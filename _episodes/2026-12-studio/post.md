@@ -11,7 +11,7 @@ image:
   height: 630
 ---
 
-<!-- DRAFT — open items: EQ clip (optional, in progress); set date. -->
+<!-- DRAFT — open items: listen to the EQ clip; set date. -->
 
 Every preset on the pedal used to be tuned the same way: play a bit, turn the knob, squint at a screen the size of a postage stamp, play again, and try to remember what it sounded like a minute ago. It works, but it's slow, and it hides the most useful thing of all: what the pedal is actually *doing* to the sound.
 
@@ -46,6 +46,15 @@ An ordinary EQ plugin draws the curve its settings *should* produce. Studio does
 ![Studio a few days later, tuning the Tanglewood slide preset. The EQ is now a smooth golden curve with three round handles on it, labelled LO, MID and HI, that can be dragged with the mouse; the MID handle pulls a deep notch near 300 Hz. Behind it, the dry and wet spectra are drawn as filled shapes, and the dotted measured-difference line runs across the top. The right-hand panel lists the preset's settings as sliders.](assets/studio-eq-nodes.jpg)
 
 The EQ grew handles you can drag. The frequency axis got plain-English bands, so "cut the mud" points at somewhere on the screen. There's an overlay that marks a played note's harmonics, and a **Solo** button that boosts one narrow band so you can hear what lives there.
+
+Here's a real use. Through the pickup, my Walden honks on G3, the note at 196 Hz: it jumps out louder than everything around it. In the clip below, the loop is playing and the EQ starts flat. I pull the **MID** handle down onto 196 Hz and narrow it, then pull a second handle, **MID2**, down onto 588 Hz, three times higher, where the note's third harmonic sits. Then I switch the EQ off for a few seconds and back on, so you can hear the honk come back and go away again.
+
+<video controls preload="none" playsinline width="1280" height="482" poster="assets/studio-eq-honk-poster.jpg" style="width:100%;height:auto" aria-label="About thirty seconds of Studio taming a honky G3 note on the Walden guitar while a loop plays. The note detector reads G3 at 196 Hz. The MID handle is dragged down into a narrow notch at 196 Hz, then the MID2 handle into a second notch at 588 Hz, and the matching peaks in the spectrum drop. The EQ is then switched off, the settings panel greys out and the peaks return, and it is switched back on.">
+  <source src="assets/studio-eq-honk.mp4" type="video/mp4">
+  <a href="assets/studio-eq-honk.mp4">Watch the clip (MP4, 32 seconds, with sound)</a>
+</video>
+
+*Taming the Walden's G3 honk: a narrow cut at 196 Hz (**MID**), a second at 588 Hz (**MID2**), then the EQ off and on again to compare.*
 
 The other effects each got their own picture, and the rule for which picture was simple: a control goes on the graph that matches what it does.
 
