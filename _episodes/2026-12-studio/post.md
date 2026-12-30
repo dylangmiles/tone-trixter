@@ -78,6 +78,13 @@ So Studio records. A take saves the dry pickup signal, and Studio can send it **
 
 While it records, Studio also saves every frame of the display. Drag along the take afterwards and the whole view, spectrum and compressor and saturation included, jumps back to exactly that moment.
 
+<video controls preload="none" playsinline muted width="1280" height="482" poster="assets/studio-scrub-poster.jpg" style="width:100%;height:auto" aria-label="About twenty seconds, silent, of the playhead being dragged back and forth along a recorded take of the Walden guitar. As it moves from note to note, the spectrum above redraws to show that exact moment of the take.">
+  <source src="assets/studio-scrub.mp4" type="video/mp4">
+  <a href="assets/studio-scrub.mp4">Watch the clip (MP4, 20 seconds, no sound)</a>
+</video>
+
+*Scrubbing through the take. Wherever the playhead lands, the display shows that moment as it was recorded. (No sound: scrubbing is silent.)*
+
 ## Making the Pickup Sound Like a Microphone
 
 The whole project started from one question: can a cheap piezo pickup sound like a good microphone? Until now, the answer was a body IR captured offline, with scripts, over an afternoon. Studio turns that into a button.
