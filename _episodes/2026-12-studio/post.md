@@ -60,12 +60,12 @@ Tuning by playing has a flaw: you never play the same phrase the same way twice,
 
 So Studio records. A take saves the dry pickup signal, and Studio can send it **back into the pedal** over the same USB cable, as if I were playing it again (*reamping*). Change a setting, replay the same take, and the only thing that's different is the setting. Pick out a short section of the waveform and it loops.
 
-<video controls preload="none" playsinline width="1280" height="756" poster="assets/studio-record-take-poster.jpg" style="width:100%;height:auto" aria-label="Fifteen seconds of Studio recording a take: the spectrum moves as the guitar is played, the take's waveform grows along the strip underneath, and recording stops to leave the finished take ready to scrub.">
+<video controls preload="none" playsinline width="1280" height="482" poster="assets/studio-record-take-poster.jpg" style="width:100%;height:auto" aria-label="Twenty seconds of Studio recording a take of the Walden guitar: Capture is clicked, the take's waveform builds along the strip underneath while the spectrum follows the playing, then Stop is clicked and the finished take appears, ready to loop.">
   <source src="assets/studio-record-take.mp4" type="video/mp4">
-  <a href="assets/studio-record-take.mp4">Watch the clip (MP4, 15 seconds)</a>
+  <a href="assets/studio-record-take.mp4">Watch the clip (MP4, 20 seconds)</a>
 </video>
 
-*Recording a take of the travel guitar with the mic alongside it. The take grows along the bottom while the spectrum follows the playing.*
+*Recording a take of the Walden. Press Capture and play: the take builds along the bottom while the spectrum follows the playing. Press Stop and it's ready to loop and replay.*
 
 While it records, Studio also saves every frame of the display. Drag along the take afterwards and the whole view, spectrum and compressor and saturation included, jumps back to exactly that moment.
 
