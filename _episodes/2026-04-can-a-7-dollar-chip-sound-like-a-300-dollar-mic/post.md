@@ -108,7 +108,7 @@ The IR for this project was captured using a **Universal Audio Gigcaster 8** aud
 
 The IR was then generated using the [Cuki IR Generator](https://github.com/kienphanhuy/Cuki-IR-generator-Python), a Python/Colab tool that performs the deconvolution, and validated in the DAW using Nembrini's IR Loader plugin before moving to the bench.
 
-Full capture methodology: [the IR capture guide]({{ site.baseurl }}{% link ir_capture_guide.md %})
+*Update, December 2026:* the pedal's own desktop app now builds this kind of IR from a single take. See [Episode 9, Studio]({{ '/episodes/2026-12-studio/' | relative_url }}).
 
 ---
 
