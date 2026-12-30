@@ -77,6 +77,13 @@ The recipe is simple to say. Play with the guitar going into the first input and
 
 **Compute match IR** does that in one click. Then you can flip between the pickup through the new IR, the pedal's current sound, and the real microphone, all matched in level, without the pedal even being plugged in. The first time I tried it, the pickup through the match IR sounded remarkably like the mic.
 
+<video controls preload="none" playsinline width="1280" height="482" poster="assets/studio-mic-match-ab-poster.jpg" style="width:100%;height:auto" aria-label="Sixteen seconds of Studio playing the same four-second loop of the Walden guitar four times, with the playback source switched each time in the clip toolbar: DRY, then CH A DRY + New IR, then Mic, then CH A DRY + New IR again.">
+  <source src="assets/studio-mic-match-ab.mp4" type="video/mp4">
+  <a href="assets/studio-mic-match-ab.mp4">Watch the clip (MP4, 16 seconds, with sound)</a>
+</video>
+
+*The Walden, recorded on 30 December: the same four-second loop as the raw pickup (**DRY**), through the new match IR (**CH A DRY + New IR**), as the real microphone (**Mic**), and through the match IR once more. The levels are matched, so only the tone changes. Headphones help.*
+
 The first match IR to go onto the pedal for real was the Garrison's, on 27 November. I kept the old preset alongside it and compared the two by ear. Both sounded great, and the match won.
 
 One thing caught me out. The first match IRs added about 21 milliseconds of delay, far more than the pedal's own 3. The filter's peak sat in the middle of its 2048 points instead of at the start. That's a normal way to build a filter, but in a live pedal you feel it. Reshaping it so the energy comes first (*minimum phase*) kept the sound identical and brought the delay back to zero.
