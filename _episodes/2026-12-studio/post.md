@@ -11,7 +11,7 @@ image:
   height: 630
 ---
 
-<!-- DRAFT — open items: listen to the clip's audio before publishing; set date. -->
+<!-- DRAFT — open items: EQ clip (optional, in progress); set date. -->
 
 Every preset on the pedal used to be tuned the same way: play a bit, turn the knob, squint at a screen the size of a postage stamp, play again, and try to remember what it sounded like a minute ago. It works, but it's slow, and it hides the most useful thing of all: what the pedal is actually *doing* to the sound.
 
