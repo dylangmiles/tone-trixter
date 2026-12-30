@@ -3,7 +3,7 @@ title: "Studio"
 description: "Tone Trixie Studio: a desktop app that shows what the Tone Trixie guitar pedal does to a piezo signal, and builds an IR that makes the pickup sound like a mic."
 subtitle: "A pedal you tune by ear, through a knob and a screen the size of a stamp, needed a bigger window."
 episode: 9
-date: 2026-12-24  # TODO set on publish
+date: 2026-12-30
 permalink: /episodes/2026-12-studio/
 image:
   path: /assets/og/og-episode-9.jpg
@@ -11,7 +11,7 @@ image:
   height: 630
 ---
 
-<!-- DRAFT — open items: listen to the EQ clip; set date. -->
+<!-- DRAFT — open item: listen to the EQ clip. Remove this line on publish. -->
 
 Every preset on the pedal used to be tuned the same way: play a bit, turn the knob, squint at a screen the size of a postage stamp, play again, and try to remember what it sounded like a minute ago. It works, but it's slow, and it hides the most useful thing of all: what the pedal is actually *doing* to the sound.
 
