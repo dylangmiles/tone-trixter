@@ -15,7 +15,6 @@ platforms. The old path redirects.
 
 The repo names keep the project's older name, *tone-trixter*, so existing links still work.
 
-
 | Repo | Holds |
 |---|---|
 | [`pico-tone-trixter`](https://github.com/dylangmiles/pico-tone-trixter) | RP2350 firmware (V1 prototype, frozen) |
