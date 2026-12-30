@@ -92,7 +92,7 @@ The recipe is simple to say. Play with the guitar going into the first input and
 
 **Compute match IR** does that in one click. Then you can flip between the pickup through the new IR, the pedal's current sound, and the real microphone, all matched in level, without the pedal even being plugged in. The first time I tried it, the pickup through the match IR sounded remarkably like the mic.
 
-<video controls preload="none" playsinline width="1280" height="482" poster="assets/studio-mic-match-ab-poster.jpg" style="width:100%;height:auto" aria-label="About twenty-five seconds of Studio playing the same four-second loop of the Walden guitar, twice through for each playback source chosen in the clip toolbar: DRY, then CH A DRY + New IR, then Mic. The spectrum shows the matching trace for each one.">
+<video controls preload="none" playsinline width="1280" height="482" poster="assets/studio-mic-match-ab-poster.jpg" style="width:100%;height:auto" aria-label="About twenty-five seconds of Studio playing the same four-second loop of the Walden guitar, twice through for each playback source chosen in the clip toolbar: DRY, then CH A DRY + New IR, then Mic. The spectrum shows the matching trace for each one. A large label at the top names what you are hearing: 1 of 3, raw piezo pickup; 2 of 3, pickup plus match IR; 3 of 3, real microphone.">
   <source src="assets/studio-mic-match-ab.mp4" type="video/mp4">
   <a href="assets/studio-mic-match-ab.mp4">Watch the clip (MP4, 25 seconds, with sound)</a>
 </video>
